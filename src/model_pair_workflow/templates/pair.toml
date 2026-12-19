@@ -1,0 +1,8 @@
+verify = ["npm", "test"]       # argv list, never a shell string
+max_rounds = 4
+
+[planner]                      # plans and reviews (read-only)
+agent = "claude"               # claude | codex | gemini | relay | custom
+
+[executor]                     # edits the files
+agent = "codex"                # claude | codex | gemini | custom
